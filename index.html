@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wordly Dictionary SPA</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>📘 Wordly Dictionary</h1>
+
+    <!-- Search Form -->
+    <form id="search-form">
+      <input 
+        type="text" 
+        id="word-input" 
+        placeholder="Enter a word..." 
+        aria-label="Search word"
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="error-message"></p>
+
+    <div id="result">
+      <h2 id="word"></h2>
+      <p id="phonetic"></p>
+      <audio id="audio" controls></audio>
+
+      <h3>Definition:</h3>
+      <p id="definition"></p>
+
+      <h3>Example:</h3>
+      <p id="example"></p>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
